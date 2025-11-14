@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NewsSite — Landing</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">NewsSite</a>
+      <nav class="main-nav">
+        <a href="entertainment.html">Entertainment</a>
+        <a href="sports.html">Sports</a>
+        <a href="fashion.html">Fashion</a>
+        <a href="comics.html">Caricature / Comics</a>
+        <a href="editorial.html">Editorial</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Welcome to NewsSite</h1>
+      <p>Your daily source of entertainment scoops, sports highlights, fashion trends, and original editorials.</p>
+      <p>Stay updated with curated stories from around the world — refreshed every day.</p>
+      <div class="hero-cta">
+        <a class="btn" href="entertainment.html">Celebrity Spotlight</a>
+        <a class="btn ghost" href="sports.html">Latest Sports</a>
+      </div>
+    </section>
+
+    <section class="featured">
+      <h2>Featured</h2>
+      <div class="expand-grid">
+
+        <div class="expand-card">
+          <div class="expand-header">
+            <h3>Exclusive: Inside the Biggest Celebrity Event</h3>
+          </div>
+          <div class="expand-content">
+            <img src="https://i.ibb.co/HTnxXZvd/image.png" width="100%">
+            <p>The red carpet lit up with dazzling gowns, bold fashion choices, and surprising reunions. Our reporters
+              were on‑site to capture the most unforgettable moments.</p>
+            <a href="entertainment.html">Read more →</a>
+          </div>
+        </div>
+
+        <div class="expand-card">
+          <div class="expand-header">
+            <h3>Championship Roundup</h3>
+          </div>
+          <div class="expand-content">
+            <p>A shocking twist in last night's finals! Experts reveal how the underdogs managed to shift the momentum
+              in a dramatic finish.</p>
+            <a href="sports.html">Read more →</a>
+          </div>
+        </div>
+
+        <div class="expand-card">
+          <div class="expand-header">
+            <h3>Fashion Week 2025: Trends to Watch</h3>
+          </div>
+          <div class="expand-content">
+            <p>Bold colors, futuristic textures, and the surprising return of vintage silhouettes — see what designers
+              unveiled this season.</p>
+            <a href="fashion.html">Read more →</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© NewsSite — Sample demo</p>
+    </div>
+  </footer>
+
+  <script>
+    // Toggle menu for mobile
+    const btn = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.main-nav');
+    btn.addEventListener('click', () => nav.classList.toggle('open'));
+
+    // Expandable cards
+    const cards = document.querySelectorAll('.expand-card');
+    cards.forEach(card => {
+      card.addEventListener('click', () => {
+        card.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="NewsSite Comics: Caricatures and comic strips for laughs and commentary.">
+  <title>Caricature / Comics — NewsSite</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Grid for expandable cards */
+    .expand-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .expand-card {
+      background: #f0f0f0;
+      border-radius: 6px;
+      padding: 15px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .expand-card:hover {
+      background: #e9e9e9;
+    }
+
+    .expand-header h3 {
+      margin: 0;
+    }
+
+    .expand-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+      margin-top: 10px;
+    }
+
+    .expand-card.open .expand-content {
+      max-height: 800px;
+    }
+
+    .expand-content img {
+      width: 100%;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">NewsSite</a>
+      <nav class="main-nav">
+        <a href="entertainment.html">Entertainment</a>
+        <a href="sports.html">Sports</a>
+        <a href="fashion.html">Fashion</a>
+        <a href="comics.html">Caricature / Comics</a>
+        <a href="editorial.html">Editorial</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Caricature / Comics</h1>
+
+    <div class="expand-grid">
+      <div class="expand-card">
+        <div class="expand-header">
+          <h3>Comic Strip: "The Daily Laugh"</h3>
+        </div>
+        <div class="expand-content">
+          <img src="https://th.bing.com/th/id/R.520b4efe4b914cb3ec4a78fa0a025987?rik=Ov9AzVlIku4Jdw&riu=http%3a%2f%2f1.bp.blogspot.com%2f-5fXLumGqoIU%2fUfHmiP21i9I%2fAAAAAAAAEdY%2fSBMwbUXNPkA%2fs1600%2fGarfield%2bcomics.jpg&ehk=fQNGQwB0k558XnjXaiMBqJvdjEaUEc2N4gXeuXsPk1A%3d&risl=&pid=ImgRaw&r=0" alt="Comic Strip">
+          <p>A humorous take on daily life. Enjoy today's strip!</p>
+          <a href="#">Read full strip →</a>
+        </div>
+      </div>
+
+      <div class="expand-card">
+        <div class="expand-header">
+          <h3>Caricature: Famous Faces</h3>
+        </div>
+        <div class="expand-content">
+          <img src="https://www.boredart.com/wp-content/uploads/2016/08/Portrait-Caricatures-Of-Famous-Peoples-17.jpg" alt="Caricature">
+          <p>Spot the celebrity in these fun caricatures. Each image captures a playful exaggeration of famous
+            personalities.</p>
+          <a href="#">View caricatures →</a>
+        </div>
+      </div>
+
+      <div class="expand-card">
+        <div class="expand-header">
+          <h3>Submit Your Comic</h3>
+        </div>
+        <div class="expand-content">
+          <img src="data:image/webp;base64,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" alt="Submit Comic">
+          <p>Send us your own comic or caricature for a chance to be featured! Showcase your creativity to our audience.
+          </p>
+          <a href="#">Submit here →</a>
+        </div>
+      </div>
+
+      <div class="expand-card">
+        <div class="expand-header">
+          <h3>Comic Collage</h3>
+        </div>
+        <div class="expand-content">
+          <img src="https://i.ibb.co/gFfGvZKv/worlds-finest-comics-153.jpg" alt="Comic 1">
+          <img src="https://i.ibb.co/yFF0fySL/image.png" alt="Comic 2">
+          <img src="https://i.ibb.co/RGmgcb0x/image.png" alt="Comic 3">
+          <p>Enjoy a collection of our weekly highlights. From classic strips to modern takes, find your favorite comic
+            here!</p>
+          <a href="#">See more comics →</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© NewsSite — Comics</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const btn = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.main-nav');
+    btn.addEventListener('click', () => nav.classList.toggle('open'));
+
+    // Expandable cards
+    const cards = document.querySelectorAll('.expand-card');
+    cards.forEach(card => {
+      const header = card.querySelector('.expand-header');
+      header.addEventListener('click', () => {
+        card.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+
+</html>

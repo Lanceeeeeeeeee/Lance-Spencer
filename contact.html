@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="Contact NewsSite: Send tips, feedback, or advertising inquiries.">
+  <title>Contact Us — NewsSite</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Expandable cards grid */
+    .expand-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .expand-card {
+      background: #f0f0f0;
+      border-radius: 6px;
+      padding: 15px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .expand-card:hover {
+      background: #e9e9e9;
+    }
+
+    .expand-header h3 {
+      margin: 0;
+    }
+
+    .expand-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+      margin-top: 10px;
+    }
+
+    .expand-card.open .expand-content {
+      max-height: 800px;
+    }
+
+    .expand-content p,
+    .expand-content form {
+      margin-top: 10px;
+    }
+
+    .expand-content input,
+    .expand-content textarea {
+      width: 100%;
+      padding: 8px;
+      margin: 5px 0;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+    }
+
+    .expand-content button {
+      padding: 8px 16px;
+      border: none;
+      border-radius: 4px;
+      background: #007bff;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">NewsSite</a>
+      <nav class="main-nav">
+        <a href="entertainment.html">Entertainment</a>
+        <a href="sports.html">Sports</a>
+        <a href="fashion.html">Fashion</a>
+        <a href="comics.html">Caricature / Comics</a>
+        <a href="editorial.html">Editorial</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Contact Us</h1>
+
+    <div class="expand-grid">
+      <div class="expand-card">
+        <div class="expand-header">
+          <h3>Contact Info</h3>
+        </div>
+        <div class="expand-content">
+          <p><strong>Email:</strong> <a href="mailto:info@newssite.com">info@newssite.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:5551234567">(555) 123-4567</a></p>
+        </div>
+      </div>
+
+      <div class="expand-card">
+        <div class="expand-header">
+          <h3>Send a Message</h3>
+        </div>
+        <div class="expand-content">
+          <form class="contact-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <button type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© NewsSite — Contact</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const btn = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.main-nav');
+    btn.addEventListener('click', () => nav.classList.toggle('open'));
+
+    // Expandable cards
+    const cards = document.querySelectorAll('.expand-card');
+    cards.forEach(card => {
+      const header = card.querySelector('.expand-header');
+      header.addEventListener('click', () => {
+        card.classList.toggle('open');
+      });
+    });
+
+    // Contact form alert
+    const form = document.querySelector('.contact-form');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Thank you! Your message has been sent.');
+      form.reset();
+    });
+  </script>
+</body>
+
+</html>

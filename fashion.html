@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="Fashion news: runway coverage, designer profiles, and style guides.">
+  <title>Fashion — NewsSite</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Grid for expandable cards */
+    .expand-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .expand-card {
+      background: #f0f0f0;
+      border-radius: 6px;
+      padding: 15px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .expand-card:hover {
+      background: #e9e9e9;
+    }
+
+    .expand-header h3 {
+      margin: 0;
+    }
+
+    .expand-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+      margin-top: 10px;
+    }
+
+    .expand-card.open .expand-content {
+      max-height: 800px;
+    }
+
+    .expand-content img {
+      width: 100%;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">NewsSite</a>
+      <nav class="main-nav">
+        <a href="entertainment.html">Entertainment</a>
+        <a href="sports.html">Sports</a>
+        <a href="fashion.html">Fashion</a>
+        <a href="comics.html">Comics</a>
+        <a href="editorial.html">Editorial</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Fashion</h1>
+
+    <div class="expand-grid">
+      <div class="expand-card">
+        <div class="expand-header">
+          <h3>Fashion Week 2025: Top Trends</h3>
+        </div>
+        <div class="expand-content">
+          <img src="https://stylecaster.com/wp-content/uploads/2018/09/gettyimages-1037636624.jpg" alt="Fashion Week">
+          <p>Our editors highlight the designers and silhouettes that stole the show. Bold colors, textures, and
+            avant-garde styles dominate this season.</p>
+          <a href="#">Explore trends →</a>
+        </div>
+      </div>
+
+      <div class="expand-card">
+        <div class="expand-header">
+          <h3>Style Tips for Fall</h3>
+        </div>
+        <div class="expand-content">
+          <img src="https://th.bing.com/th/id/OIP.0jGnaUsTV72L9KNO5kOMIwHaMW?w=193&h=322&c=7&r=0&o=7&cb=ucfimg2&pid=1.7&rm=3&ucfimg=1" alt="Style Tips">
+          <p>How to mix textures, layer smartly, and stretch your wardrobe across seasons. Outfit inspiration from top
+            fashion influencers.</p>
+          <a href="#">Get tips →</a>
+        </div>
+      </div>
+
+      <div class="expand-card">
+        <div class="expand-header">
+          <h3>Designer Spotlight: Alex Lee</h3>
+        </div>
+        <div class="expand-content">
+          <img src="https://cdn.karishmacreations.com/04512843594.jpg" alt="Designer Spotlight">
+          <p>From small collections to global acclaim, Alex Lee shares the inspiration and challenges behind the latest
+            runway collection.</p>
+          <a href="#">Read spotlight →</a>
+        </div>
+      </div>
+
+      <div class="expand-card">
+        <div class="expand-header">
+          <h3>Sustainable Fashion Trends</h3>
+        </div>
+        <div class="expand-content">
+          <img src="https://www.saharacentre.com/storage/attachments/0/Cloth_blog_909993_highres.jpg" alt="Sustainable Fashion">
+          <p>Discover eco-friendly materials, recycling initiatives, and designers leading the sustainability movement
+            in fashion.</p>
+          <a href="#">Learn more →</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© NewsSite — Fashion</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const btn = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.main-nav');
+    btn.addEventListener('click', () => nav.classList.toggle('open'));
+
+    // Expandable cards
+    const cards = document.querySelectorAll('.expand-card');
+    cards.forEach(card => {
+      const header = card.querySelector('.expand-header');
+      header.addEventListener('click', () => {
+        card.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+
+</html>
